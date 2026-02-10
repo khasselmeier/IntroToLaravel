@@ -8,7 +8,7 @@
             <a href="/quitjobs/{{ $quitJob->id }}" class="block w-full px-4 py-6 border border-gray-300 rounded-lg ">
                 <div class="font-bold text-blue-500 text-sm">
                     {{-- Show first name if available, else Anonymous --}}
-                    {{ $quitJob->user->first_name ?? $quitJob->user->name ?? 'Anonymous' }}
+                    {{ $quitJob->user->first_name ?? $quitJob->user->last_name ?? 'Anonymous' }}
                 </div>
                 <div>
                     <strong>{{ $quitJob->title }}</strong>
